@@ -1,0 +1,10 @@
+# Build output: scripts/build.sh and SwiftPM
+build/
+.build/
+.swiftpm/
+
+# macOS
+.DS_Store
+
+# Local env files, never committed (secrets live in the Keychain and on Vercel)
+.env*

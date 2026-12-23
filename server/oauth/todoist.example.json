@@ -1,0 +1,10 @@
+{
+  "client_id": "https://sidetrack.example.com/oauth/todoist.json",
+  "client_name": "Sidetrack",
+  "client_uri": "https://sidetrack.example.com",
+  "redirect_uris": ["https://sidetrack.example.com/api/todoist-callback"],
+  "token_endpoint_auth_method": "none",
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "scope": "data:read_write"
+}

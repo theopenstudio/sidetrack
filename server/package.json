@@ -1,0 +1,6 @@
+{
+  "name": "sidetrack-feedback",
+  "private": true,
+  "type": "module",
+  "description": "Files feedback from the Sidetrack app as Linear issues (holds the Linear key so the app never does), and hosts the Sign in with Todoist client document and redirect."
+}
